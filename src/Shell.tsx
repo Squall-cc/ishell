@@ -1,10 +1,12 @@
-import './style.css';
-import {createSignal} from "solid-js";
+import './style.css'
+import { createSignal } from "solid-js"
+
+const [buffer, setBuffer] = createSignal("")
+
 export default () => {
-  const [buffer, setBuffer] = createSignal(0);
-  return <div>
-    {buffer.toString()}
-
-  </div>;
-
+  return <div>{buffer().toString()}</div>
 };
+
+export function updateBuffer(text: string) {
+  setBuffer(buffer() + "\n" + text)
+}
