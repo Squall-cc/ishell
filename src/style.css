@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: "Fira Mono", monospace;
+    min-height: 100vh;
+}
+
+
+.fira-mono-regular {
+    font-family: "Fira Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+body {
+    font-weight: 400;
+}
