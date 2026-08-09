@@ -1,12 +1,18 @@
-import './style.css'
 import { createSignal } from "solid-js"
-
-const [buffer, setBuffer] = createSignal("")
+export const [buffer, setBuffer] = createSignal("")
 
 export default () => {
-  return <div>{buffer().toString()}</div>
-};
+  return <div style={{ "white-space": "pre-wrap" }}>{buffer()}</div>
 
+};
+let n = 0
 export function updateBuffer(text: string) {
-  setBuffer(buffer() + "\n" + text)
+  if (n != 0) {
+    setBuffer(buffer() + `
+` + text)
+  } else {
+    setBuffer(text)
+  }
+  n = n+ 1
+
 }
